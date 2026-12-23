@@ -374,3 +374,12 @@ It also includes other third-party code with permissive licenses:
 - **MAX30102 driver**: MIT / Permissive
 
 Please ensure you keep the original license terms and copyright notices from each third-party source when modifying or redistributing the project, in addition to complying with the GPLv3 for the overall project.
+
+---
+
+## Support / Donate
+
+Enjoying this project? Instead of buying me a coffee, please consider supporting LÖSEV (Foundation for Children with Leukemia) with a donation.
+
+- [Donate to LÖSEV (English)](https://www.losev.org.tr/v6/en)
+- [Donate to LÖSEV (Direct Page — TR)](https://www.losev.org.tr/bagis)
